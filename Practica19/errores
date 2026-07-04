@@ -1,0 +1,15 @@
+function dividir(a, b) {
+  try {
+    if (b === 0) {
+      throw "Error, no se puede dividir por cero";
+    }
+
+    return a / b;
+  } catch (error) {
+    console.error("Ocurrió un error en la división", error);
+  } finally {
+    console.log("Finalizó la ejecución");
+  }
+}
+
+console.log(dividir(10, 5));
